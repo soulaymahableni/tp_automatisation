@@ -4,12 +4,12 @@ from email.message import EmailMessage
 
 SMTP_HOST = "smtp.example.com"
 SMTP_PORT = 587
-SMTP_USER = "omelkirrebei22@gmail.com"
+SMTP_USER = "slayma680@gmail.com"
 SMTP_PASS = "*********"
 
 msg = EmailMessage()
 msg["From"] = SMTP_USER
-msg["To"] = "omelkirrb5@gmail.com"
+msg["To"] = "slayma680@gmail.com"
 msg["Subject"] = "Alerte automatique"
 msg.set_content("Ceci est un message d'alerte.")
 
